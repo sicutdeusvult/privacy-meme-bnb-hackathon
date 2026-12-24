@@ -1,0 +1,135 @@
+{
+  "chainId": 97,
+  "network": "BNB Smart Chain Testnet (Chapel)",
+  "saleVersion": 2,
+  "saleRuntimeKeccak256": "0xe8fbb161328f52ebd4f02e321553a9288091b141b99167ab6ed75a77d41a72ab",
+  "cashRuntimeKeccak256": "0x080bac70babff2098ba29019c9c2b249257b5adb6244f36a3153ad2867b58414",
+  "sales": [
+    {
+      "symbol": "MEET",
+      "sale": "0xE5C60FF6B94eF8cfee34F0126C51cc10BcFe73cF",
+      "cash": "0xcE8e63551C9ab56f2Fe0e75244A633124eD4ce17",
+      "transactions": [
+        {
+          "action": "Opened",
+          "block": 148972312,
+          "tx": "0xcf162042485cde7f15853d4b7140617da877467b4106615b79da0c3f7ec169cf"
+        },
+        {
+          "action": "Funded",
+          "block": 148972362,
+          "tx": "0x47ff7ea01e183eef292270238687e76cf3c6653cea21d381cb0876947e0f386a"
+        },
+        {
+          "action": "BidAccepted",
+          "block": 148972375,
+          "tx": "0x1731d7be6928d695b1445314f56f59c3c9c695797031599983bad0bcb89753ed"
+        },
+        {
+          "action": "Funded",
+          "block": 148972380,
+          "tx": "0x508702939b4832e454ec8d727455396580bcebc97c44feed1bd8265d21294b14"
+        },
+        {
+          "action": "BidAccepted",
+          "block": 148972394,
+          "tx": "0x24ebe4173f558ecbc0e2c662ad8e4f0bd7b73bc0b9aa7cd2c3f91d1a554e62c2"
+        },
+        {
+          "action": "Closed",
+          "block": 148973688,
+          "tx": "0x2af50b0d2670b55bf492b3c87ba891dc30d4323b20660e42f86ea65fc5324ce2"
+        },
+        {
+          "action": "Claimed",
+          "block": 148973702,
+          "tx": "0x389b30c2aa6a61a99c3f9af6e260f5284a4cbf40d2eb776ad3c864aada00c10d"
+        },
+        {
+          "action": "Claimed",
+          "block": 148973717,
+          "tx": "0x99bd7a81daf1a6ce55fb767dc6aa107ead1b540ebdcea3dabc1eb4390ce32b7b"
+        }
+      ]
+    },
+    {
+      "symbol": "BACK",
+      "sale": "0x7a3c85c84e5b024DA593F1a87Aaf750274958643",
+      "cash": "0x6d6ebDE7E607c3027D31753bb35dCAb34ce9A055",
+      "transactions": [
+        {
+          "action": "Opened",
+          "block": 148972329,
+          "tx": "0xe049884f046ddb9f0c3a50bbeb629a10f29a3abbeda65d8cae7d4e10193b61b1"
+        },
+        {
+          "action": "Funded",
+          "block": 148972406,
+          "tx": "0x70996da77f391ea8bb01c774397ca2a7f7e219c8e04dab31c8c4f995c73eda10"
+        },
+        {
+          "action": "BidAccepted",
+          "block": 148972420,
+          "tx": "0x1500d2ba3328641cbe52dc1efa9099eda7f1125c81fbb39aba882bfec24955f3"
+        },
+        {
+          "action": "Closed",
+          "block": 148973732,
+          "tx": "0x4a3fd79ec8d76b8012ec271c8fa206b0e92d69ff1f5f2133158ed4d16f148687"
+        },
+        {
+          "action": "Claimed",
+          "block": 148973746,
+          "tx": "0x2206739e1be4b3483e8a0be5be06b9cead9ac167663437f8933fec82dbbb289f"
+        }
+      ]
+    },
+    {
+      "symbol": "FAIR",
+      "sale": "0xa19e6E089841C2EDE96A235A0D96A710eD535c05",
+      "cash": "0x32D32d8Ec47c36b5963112BE3F1911C433188994",
+      "transactions": [
+        {
+          "action": "Opened",
+          "block": 148972346,
+          "tx": "0x176a4a548adf7e29be3d53a408d068d004a02b126775d693a3a8270da945949b"
+        },
+        {
+          "action": "Funded",
+          "block": 148972434,
+          "tx": "0x590ec4e9ed503e12503d33dc9e1e633997048ba281fed2c4365837af0e32b14e"
+        },
+        {
+          "action": "BidAccepted",
+          "block": 148972448,
+          "tx": "0xcafd396b08c178777ac7b8ef43afb5248c874fef8991b567370ceb6e7f35bd4b"
+        },
+        {
+          "action": "Funded",
+          "block": 148972461,
+          "tx": "0xa63b8377db7f27555659da9b837aa051f60157ed1c021dbc44db4a3c4e7b6df4"
+        },
+        {
+          "action": "BidAccepted",
+          "block": 148972475,
+          "tx": "0x043a27b5116ee4a346c7672cdd2b80031c8d4aeb46abf7ba5113795029988729"
+        },
+        {
+          "action": "Closed",
+          "block": 148973760,
+          "tx": "0xb21a85f23cb376b06e627073c6c576487f1f216b5dff6ee6b4c7511cd1663040"
+        },
+        {
+          "action": "Claimed",
+          "block": 148973775,
+          "tx": "0xcc809d8c3c461f7bc84b2f329bbee81ec21e8123448d052b376680dc41b4ceac"
+        },
+        {
+          "action": "Claimed",
+          "block": 148973789,
+          "tx": "0x387da04d8da8d4808daf1b1c132d0656d5687caabfb0d1756a462bac18353f7e"
+        }
+      ]
+    }
+  ]
+}
